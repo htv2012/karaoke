@@ -318,6 +318,7 @@
 | [Màu Xanh Noel](https://www.youtube.com/results?search_query=Karaoke+Màu+Xanh+Noel) | [Nguyễn Văn Đông](nguyen_van_dong.md) | [giáng sinh](giang_sinh.md) |
 | [Mái Tóc Dạ Hương](https://www.youtube.com/results?search_query=Karaoke+Mái+Tóc+Dạ+Hương) | [Nguyễn Hiền](nguyen_hien.md) |  |
 | [Mhớ Một Người](https://www.youtube.com/results?search_query=Karaoke+Mhớ+Một+Người) | [Hoài Linh](hoai_linh.md) [Mạnh Phát](manh_phat.md) |  |
+| [Miên Khúc](https://www.youtube.com/results?search_query=Karaoke+Miên+Khúc) | [Ngô Thụy Miên](ngo_thuy_mien.md) |  |
 | [Muà Xuân Trên Đỉnh Bình Yên](https://www.youtube.com/results?search_query=Karaoke+Muà+Xuân+Trên+Đỉnh+Bình+Yên) | [Từ Công Phụng](tu_cong_phung.md) | [mùa xuân](mua_xuan.md) |
 | [Mùa Hoa Tuyết](https://www.youtube.com/results?search_query=Karaoke+Mùa+Hoa+Tuyết) | [Xuân Điềm](xuan_diem.md) | [giáng sinh](giang_sinh.md) |
 | [Mùa Sao Sáng](https://www.youtube.com/results?search_query=Karaoke+Mùa+Sao+Sáng) | [Nguyễn Văn Đông](nguyen_van_dong.md) | [giáng sinh](giang_sinh.md) |
