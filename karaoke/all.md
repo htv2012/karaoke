@@ -319,7 +319,6 @@
 | [Mái Tóc Dạ Hương](https://www.youtube.com/results?search_query=Karaoke+Mái+Tóc+Dạ+Hương) | [Nguyễn Hiền](nguyen_hien.md) |  |
 | [Mhớ Một Người](https://www.youtube.com/results?search_query=Karaoke+Mhớ+Một+Người) | [Hoài Linh](hoai_linh.md) [Mạnh Phát](manh_phat.md) |  |
 | [Miên Khúc](https://www.youtube.com/results?search_query=Karaoke+Miên+Khúc) | [Ngô Thụy Miên](ngo_thuy_mien.md) |  |
-| [Muà Xuân Trên Đỉnh Bình Yên](https://www.youtube.com/results?search_query=Karaoke+Muà+Xuân+Trên+Đỉnh+Bình+Yên) | [Từ Công Phụng](tu_cong_phung.md) | [mùa xuân](mua_xuan.md) |
 | [Mùa Hoa Tuyết](https://www.youtube.com/results?search_query=Karaoke+Mùa+Hoa+Tuyết) | [Xuân Điềm](xuan_diem.md) | [giáng sinh](giang_sinh.md) |
 | [Mùa Sao Sáng](https://www.youtube.com/results?search_query=Karaoke+Mùa+Sao+Sáng) | [Nguyễn Văn Đông](nguyen_van_dong.md) | [giáng sinh](giang_sinh.md) |
 | [Mùa Thu Cánh Nâu](https://www.youtube.com/results?search_query=Karaoke+Mùa+Thu+Cánh+Nâu) | [Nguyễn Ánh 9](nguyen_anh_9.md) | [mùa thu](mua_thu.md) |
@@ -337,6 +336,7 @@
 | [Mùa Tình Yêu](https://www.youtube.com/results?search_query=Karaoke+Mùa+Tình+Yêu) | [Phạm Duy](pham_duy.md) | [ngoại quốc](ngoai_quoc.md) |
 | [Mùa Xuân Của Mẹ](https://www.youtube.com/results?search_query=Karaoke+Mùa+Xuân+Của+Mẹ) | [Trịnh Lâm Ngân](trinh_lam_ngan.md) | [mùa xuân](mua_xuan.md) |
 | [Mùa Xuân Trên Cao](https://www.youtube.com/results?search_query=Karaoke+Mùa+Xuân+Trên+Cao) | [Trầm Tử Thiêng](tram_tu_thieng.md) | [mùa xuân](mua_xuan.md) |
+| [Mùa Xuân Trên Đỉnh Bình Yên](https://www.youtube.com/results?search_query=Karaoke+Mùa+Xuân+Trên+Đỉnh+Bình+Yên) | [Từ Công Phụng](tu_cong_phung.md) | [mùa xuân](mua_xuan.md) |
 | [Mùa Xuân Đầu Tiên](https://www.youtube.com/results?search_query=Karaoke+Mùa+Xuân+Đầu+Tiên) | [Tuấn Khanh](tuan_khanh.md) | [mùa xuân](mua_xuan.md) |
 | [Mùa Xuân Đầu Tiên](https://www.youtube.com/results?search_query=Karaoke+Mùa+Xuân+Đầu+Tiên) | [Văn Cao](van_cao.md) | [mùa xuân](mua_xuan.md) |
 | [Mùa Đông Năm Ấy](https://www.youtube.com/results?search_query=Karaoke+Mùa+Đông+Năm+Ấy) | [Hoài Đức](hoai_duc.md) | [giáng sinh](giang_sinh.md) |
@@ -610,6 +610,7 @@
 | [Vũ Nữ Thân Gầy](https://www.youtube.com/results?search_query=Karaoke+Vũ+Nữ+Thân+Gầy) | [Phạm Duy](pham_duy.md) |  |
 | [Vũng Lầy Của Chúng Ta](https://www.youtube.com/results?search_query=Karaoke+Vũng+Lầy+Của+Chúng+Ta) | [Lê Uyên Phương](le_uyen_phuong.md) |  |
 | [Vẫn Có Em Bên Đời](https://www.youtube.com/results?search_query=Karaoke+Vẫn+Có+Em+Bên+Đời) | [Trịnh Công Sơn](trinh_cong_son.md) |  |
+| [Về Mái Nhà Xưa](https://www.youtube.com/results?search_query=Karaoke+Về+Mái+Nhà+Xưa) | [Nguyễn Văn Đông](nguyen_van_dong.md) |  |
 | [Về Miền Trung](https://www.youtube.com/results?search_query=Karaoke+Về+Miền+Trung) | [Phạm Duy](pham_duy.md) |  |
 | [Về Đâu Mái Tóc Người Thương](https://www.youtube.com/results?search_query=Karaoke+Về+Đâu+Mái+Tóc+Người+Thương) | [Hoài Linh](hoai_linh.md) |  |
 | [Vết Lăn Trầm](https://www.youtube.com/results?search_query=Karaoke+Vết+Lăn+Trầm) | [Trịnh Công Sơn](trinh_cong_son.md) |  |
@@ -678,6 +679,7 @@
 | [Đường Chiều Lá Rụng](https://www.youtube.com/results?search_query=Karaoke+Đường+Chiều+Lá+Rụng) | [Phạm Duy](pham_duy.md) |  |
 | [Đường Em Đi](https://www.youtube.com/results?search_query=Karaoke+Đường+Em+Đi) | [Phạm Duy](pham_duy.md) |  |
 | [Đường Nào Lên Thiên Thai](https://www.youtube.com/results?search_query=Karaoke+Đường+Nào+Lên+Thiên+Thai) | [Hoàng Nguyên](hoang_nguyen.md) | [mùa xuân](mua_xuan.md) |
+| [Đường Về](https://www.youtube.com/results?search_query=Karaoke+Đường+Về) | [Hoàng Trọng](hoang_trong.md) [Quang Khải](quang_khai.md) |  |
 | [Đường Về Việt Bắc](https://www.youtube.com/results?search_query=Karaoke+Đường+Về+Việt+Bắc) | [Từ Linh](tu_linh.md) [Đoàn Chuẩn](doan_chuan.md) |  |
 | [Đường Xưa Lối Cũ](https://www.youtube.com/results?search_query=Karaoke+Đường+Xưa+Lối+Cũ) | [Hoàng Thi Thơ](hoang_thi_tho.md) |  |
 | [Đừng Bỏ Em Một Mình](https://www.youtube.com/results?search_query=Karaoke+Đừng+Bỏ+Em+Một+Mình) | [Phạm Duy](pham_duy.md) |  |

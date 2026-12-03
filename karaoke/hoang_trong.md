@@ -15,3 +15,4 @@
 | [Ngàn Thu Áo Tím](https://www.youtube.com/results?search_query=Karaoke+Ngàn+Thu+Áo+Tím) | [Hoàng Trọng](hoang_trong.md) | [mùa thu](mua_thu.md) |
 | [Ngỡ Ngàng](https://www.youtube.com/results?search_query=Karaoke+Ngỡ+Ngàng) | [Hoàng Trọng](hoang_trong.md) [Hồ Đình Phương](ho_dinh_phuong.md) |  |
 | [Nếu Đời Không Có Anh](https://www.youtube.com/results?search_query=Karaoke+Nếu+Đời+Không+Có+Anh) | [Hoàng Trọng](hoang_trong.md) |  |
+| [Đường Về](https://www.youtube.com/results?search_query=Karaoke+Đường+Về) | [Hoàng Trọng](hoang_trong.md) [Quang Khải](quang_khai.md) |  |
